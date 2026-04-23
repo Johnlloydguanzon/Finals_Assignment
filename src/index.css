@@ -1,0 +1,97 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+/* Light Theme */
+.theme-light {
+  --primary-color: #3498db;
+  --text-color: #2c3e50;
+  --text-secondary: #7f8c8d;
+  --bg-color: #ffffff;
+  --card-bg: #f8f9fa;
+  --nav-bg: #ecf0f1;
+  --border-color: #bdc3c7;
+  --hover-bg: #e8eaed;
+  --input-bg: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Dark Theme */
+.theme-dark {
+  --primary-color: #e74c3c;
+  --text-color: #ecf0f1;
+  --text-secondary: #bdc3c7;
+  --bg-color: #2c3e50;
+  --card-bg: #34495e;
+  --nav-bg: #1a252f;
+  --border-color: #4a5f7f;
+  --hover-bg: #3d5a80;
+  --input-bg: #34495e;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Ocean Theme */
+.theme-ocean {
+  --primary-color: #16a085;
+  --text-color: #1a3a52;
+  --text-secondary: #5d7a8c;
+  --bg-color: #e8f4f8;
+  --card-bg: #d4ebf2;
+  --nav-bg: #b8dce8;
+  --border-color: #7eb3cc;
+  --hover-bg: #a8d5e6;
+  --input-bg: #ffffff;
+  --shadow-color: rgba(22, 160, 133, 0.15);
+  
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Forest Theme */
+.theme-forest {
+  --primary-color: #27ae60;
+  --text-color: #2d3e2d;
+  --text-secondary: #6b8e6b;
+  --bg-color: #f0f5f0;
+  --card-bg: #e1ede1;
+  --nav-bg: #c8dcc8;
+  --border-color: #95b895;
+  --hover-bg: #b5d4b5;
+  --input-bg: #ffffff;
+  --shadow-color: rgba(39, 174, 96, 0.15);
+  
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Smooth transitions for theme changes */
+body,
+.app-container,
+.header,
+.navbar,
+.footer,
+.content-section,
+.card-bg,
+input,
+textarea,
+button {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
